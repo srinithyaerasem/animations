@@ -1,0 +1,70 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.music {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+
+.bar {
+    width: 7px;
+    height: 20px;
+    background-color: black;
+    animation: x 3s infinite ease;
+}
+
+
+.bar1,
+.bar7,
+.bar9 {
+    animation-delay: 0s;
+}
+
+.bar2,
+.bar5,
+.bar8 {
+    animation-delay: 1s;
+}
+
+.bar3,
+.bar6 {
+    animation-delay: 2s;
+}
+
+.bar10,
+.bar4 {
+    animation-delay: 2.5s;
+}
+
+
+
+@keyframes x {
+    0% {
+        height: 5px;
+    }
+
+    50% {
+        height: 90px;
+    }
+}
